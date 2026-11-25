@@ -1,0 +1,45 @@
+name: Build PECO UNION Vial firmware
+
+on: [push, pull_request, workflow_dispatch]
+
+env:
+  # vial-qmk commit this keyboard was tested with. Update deliberately.
+  VIAL_QMK_REF: dd43959ae5c08d8a28d38a1acf7b04e86b14a344
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli
+    strategy:
+      fail-fast: false
+      matrix:
+        # trackball sensor (TRACKBALL_SENSOR in keyboards/peco_union/rules.mk)
+        sensor: [pmw3360, pmw3610]
+    steps:
+      - name: Checkout this repository
+        uses: actions/checkout@v4
+        with:
+          path: repo
+
+      - name: Fetch vial-qmk
+        run: |
+          git config --global --add safe.directory '*'
+          git init -q vial-qmk
+          cd vial-qmk
+          git remote add origin https://github.com/vial-kb/vial-qmk.git
+          git fetch -q --depth 1 origin "$VIAL_QMK_REF"
+          git checkout -q FETCH_HEAD
+          git submodule update --init --recursive --depth 1
+
+      - name: Build
+        run: |
+          cp -r repo/keyboards/peco_union vial-qmk/keyboards/
+          cd vial-qmk
+          make peco_union:vial TRACKBALL_SENSOR=${{ matrix.sensor }}
+          mv peco_union_vial.uf2 peco_union_vial_${{ matrix.sensor }}.uf2
+
+      - name: Upload firmware
+        uses: actions/upload-artifact@v4
+        with:
+          name: peco_union_vial_${{ matrix.sensor }}
+          path: vial-qmk/peco_union_vial_${{ matrix.sensor }}.uf2

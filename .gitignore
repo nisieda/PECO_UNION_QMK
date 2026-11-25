@@ -1,0 +1,5 @@
+report.txt
+__pycache__/
+*.vil
+# ZMK keymap used as converter input (contains private macros): keep it out of git
+tools/*.keymap
