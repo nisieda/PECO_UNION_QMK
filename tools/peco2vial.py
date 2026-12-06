@@ -5,15 +5,16 @@ for PECO_UNION (one XIAO RP2040 Plus, 6 x 13 matrix).
 Usage: peco2vial.py <PECO70_SPLIT/config/peco70.keymap> keyboards/peco_union/keymaps/vial
 Writes <out_dir>/keymap_data.h and <out_dir>/report.txt
 
-ZMK position -> PECO_UNION key: positions 0-62 and 64-70 keep their order; position 63
-(no key on PECO70_SPLIT) is dropped, so LAYOUT() takes 70 keys in ZMK order.
+ZMK position -> PECO_UNION key: positions 0-77 keep their order except 63 (no key on
+PECO70_SPLIT) and 78 (right row-5 Col6: PECO_UNION has 13 columns), so LAYOUT() takes
+77 keys in ZMK order.
 """
 import re
 import sys
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-NKEYS = 71
-DROP = {63}                 # PECO70_SPLIT placeholder (no key)
+NKEYS = 79
+DROP = {63, 78}             # 63: PECO70_SPLIT placeholder (no key); 78: right row 5 Col6 (no 14th column here)
 KEEP = [p for p in range(NKEYS) if p not in DROP]
 raw = open(SRC, encoding="utf-8").read()
 text = re.sub(r"/\*.*?\*/", "", raw, flags=re.S)
@@ -325,12 +326,13 @@ w(f"#define PECO_COMBO_REF_LAYER {REF_LAYER}  /* combo_map */\n")
 w("const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {")
 for i, (n, keys, _) in enumerate(layers):
     k = [resolve(keys[p]) for p in KEEP]
-    # ZMK rows: left 0-37 (7,7,7,8,6,3), right 38-70 minus 63 (6,6,6,6,5,3)
-    cuts = [7, 7, 7, 8, 6, 3, 6, 6, 6, 6, 5, 3]
+    # ZMK rows: left 0-37 (7,7,7,8,6,3), right 38-70 minus 63 (6,6,6,6,5,3),
+    # row 5 added keys: left 71-74 (4), right 75-77 (3)
+    cuts = [7, 7, 7, 8, 6, 3, 6, 6, 6, 6, 5, 3, 4, 3]
     rows, i0 = [], 0
     for n_ in cuts:
         rows.append(k[i0:i0 + n_]); i0 += n_
-    assert i0 == len(k) == 70
+    assert i0 == len(k) == 77
     w(f"    /* {i}: {n} */")
     w(f"    [{i}] = LAYOUT(")
     w(",\n".join("        " + ", ".join(r) for r in rows))

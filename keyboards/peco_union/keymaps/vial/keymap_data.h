@@ -12,13 +12,15 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_PGUP, MT(MOD_RCTL, KC_BSPC), KC_A, KC_S, KC_D, KC_F, KC_G,
         KC_PGDN, KC_LSFT, MT(MOD_LSFT, KC_Y), KC_Z, KC_X, KC_C, KC_V, KC_B,
         LT(4, KC_ENT), KC_LALT, KC_LCTL, KC_SPC, LT(3, KC_UP), LT(5, KC_SPC),
-        LT(6, KC_LEFT), LT(7, KC_DOWN), LT(14, KC_RGHT),
-        MS_BTN1, LT(13, MS_BTN3), MS_BTN2, KC_9, KC_0, KC_BSPC,
+        LT(6, KC_LEFT), LT(7, KC_DOWN), LT(2, KC_RGHT),
+        KC_6, KC_7, KC_8, KC_9, KC_0, KC_BSPC,
         KC_Y, KC_U, KC_I, KC_O, KC_P, KC_BSLS,
         KC_H, KC_J, KC_K, KC_L, KC_MINS, KC_ENT,
         KC_N, KC_M, KC_COMM, KC_DOT, KC_SLSH, KC_RSFT,
         LT(5, KC_SPC), LT(8, KC_SPC), KC_RALT, KC_RGUI, KC_RCTL,
-        MS_BTN1, LT(13, MS_BTN3), MS_BTN2
+        MS_BTN1, LT(13, MS_BTN3), MS_BTN2,
+        KC_SPC, KC_SPC, KC_SPC, KC_SPC,
+        KC_SPC, KC_SPC, KC_SPC
     ),
     /* 1: blender_00 */
     [1] = LAYOUT(
@@ -33,6 +35,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 2: blender_01 */
@@ -48,6 +52,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 3: base_01_arrow */
@@ -63,6 +69,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 4: base_02_right */
@@ -78,6 +86,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_SCLN, KC_QUOT,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, ROT_CCW, ROT_CW, ROT_CCW, ROT_CW,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 5: base_03_num */
@@ -93,6 +103,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_GRV, KC_LEFT, KC_DOWN, KC_RGHT, KC_SCLN, KC_QUOT,
         KC_BSPC, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_RALT, KC_RALT, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 6: SUB1 */
@@ -108,6 +120,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 7: SUB2 */
@@ -123,6 +137,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 8: SUB3 */
@@ -138,6 +154,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TILD, KC_LEFT, KC_DOWN, KC_RGHT, KC_COLN, KC_DQUO,
         KC_BSPC, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_LALT, KC_TRNS, KC_RALT, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 9: system */
@@ -153,6 +171,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, ROT_CCW, ROT_CW, ROT_CCW, ROT_CW,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 10: blue */
@@ -168,6 +188,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 11: func */
@@ -183,6 +205,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 12: macro */
@@ -198,6 +222,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 13: scroll */
@@ -213,6 +239,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 14: mouse */
@@ -225,9 +253,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         MS_BTN1, LT(13, MS_BTN3), MS_BTN2,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
-        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, MS_BTN1, LT(13, MS_BTN3), MS_BTN2, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS,
+        KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
     /* 15: combo_map */
@@ -236,14 +266,16 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_F24, LT(9, KC_TAB), KC_Q, KC_W, KC_E, KC_R, KC_T,
         KC_PGUP, MT(MOD_RCTL, KC_BSPC), KC_A, KC_S, KC_D, KC_F, KC_G,
         KC_PGDN, KC_LSFT, MT(MOD_LSFT, KC_Y), KC_Z, KC_X, KC_C, KC_V, KC_B,
-        LT(4, KC_ENT), KC_LALT, KC_LCTL, KC_SPC, LT(3, KC_UP), KC_F23,
-        LT(6, KC_LEFT), LT(7, KC_DOWN), LT(14, KC_RGHT),
-        KC_F22, KC_F21, KC_F20, KC_9, KC_0, KC_BSPC,
+        LT(4, KC_ENT), KC_LALT, KC_LCTL, KC_F23, LT(3, KC_UP), KC_F22,
+        LT(6, KC_LEFT), LT(7, KC_DOWN), LT(2, KC_RGHT),
+        KC_6, KC_7, KC_8, KC_9, KC_0, KC_BSPC,
         KC_Y, KC_U, KC_I, KC_O, KC_P, KC_BSLS,
         KC_H, KC_J, KC_K, KC_L, KC_MINS, KC_ENT,
         KC_N, KC_M, KC_COMM, KC_DOT, KC_SLSH, KC_RSFT,
         LT(5, KC_SPC), LT(8, KC_SPC), KC_RALT, KC_RGUI, KC_RCTL,
-        MS_BTN1, LT(13, MS_BTN3), MS_BTN2
+        MS_BTN1, LT(13, MS_BTN3), MS_BTN2,
+        KC_F21, KC_F20, KC_F19, KC_F18,
+        KC_F17, KC_F16, KC_SPC
     )
 };
 
@@ -317,21 +349,21 @@ static const vial_combo_entry_t PROGMEM peco_combos[PECO_COMBO_COUNT] = {
     { { KC_D, KC_C, COMBO_END, COMBO_END }, KC_2 }, /* dc [18, 26] */
     { { KC_F, KC_V, COMBO_END, COMBO_END }, KC_2 }, /* fv [19, 27] */
     { { KC_G, KC_B, COMBO_END, COMBO_END }, KC_4 }, /* gb [20, 28] */
-    { { KC_SPC, KC_Q, COMBO_END, COMBO_END }, C(KC_Q) }, /* q_spc [32, 9] */
-    { { KC_W, KC_SPC, COMBO_END, COMBO_END }, C(KC_W) }, /* w_spc [10, 32] */
-    { { KC_E, KC_SPC, COMBO_END, COMBO_END }, C(KC_E) }, /* e_spc [11, 32] */
+    { { KC_F23, KC_Q, COMBO_END, COMBO_END }, C(KC_Q) }, /* q_spc [32, 9] */
+    { { KC_W, KC_F23, COMBO_END, COMBO_END }, C(KC_W) }, /* w_spc [10, 32] */
+    { { KC_E, KC_F23, COMBO_END, COMBO_END }, C(KC_E) }, /* e_spc [11, 32] */
     { { KC_E, KC_LCTL, COMBO_END, COMBO_END }, C(KC_R) }, /* r_spc [11, 31] */
-    { { KC_T, KC_SPC, COMBO_END, COMBO_END }, C(KC_T) }, /* t_spc [13, 32] */
-    { { KC_A, KC_SPC, COMBO_END, COMBO_END }, C(KC_A) }, /* a_spc [16, 32] */
-    { { KC_S, KC_SPC, COMBO_END, COMBO_END }, C(KC_S) }, /* s_spc [17, 32] */
-    { { KC_D, KC_SPC, COMBO_END, COMBO_END }, C(KC_D) }, /* d_spc [18, 32] */
-    { { KC_F, KC_SPC, COMBO_END, COMBO_END }, C(KC_F) }, /* f_spc [19, 32] */
-    { { KC_G, KC_SPC, COMBO_END, COMBO_END }, C(KC_G) }, /* g_spc [20, 32] */
-    { { KC_Z, KC_SPC, COMBO_END, COMBO_END }, C(KC_Z) }, /* z_spc [24, 32] */
-    { { KC_X, KC_SPC, COMBO_END, COMBO_END }, C(KC_X) }, /* x_spc [25, 32] */
-    { { KC_C, KC_SPC, COMBO_END, COMBO_END }, C(KC_C) }, /* c_spc [26, 32] */
-    { { KC_SPC, KC_V, COMBO_END, COMBO_END }, C(KC_V) }, /* v_spc [32, 27] */
-    { { KC_B, KC_SPC, COMBO_END, COMBO_END }, C(KC_B) }, /* b_spc [28, 32] */
+    { { KC_T, KC_F23, COMBO_END, COMBO_END }, C(KC_T) }, /* t_spc [13, 32] */
+    { { KC_A, KC_F23, COMBO_END, COMBO_END }, C(KC_A) }, /* a_spc [16, 32] */
+    { { KC_S, KC_F23, COMBO_END, COMBO_END }, C(KC_S) }, /* s_spc [17, 32] */
+    { { KC_D, KC_F23, COMBO_END, COMBO_END }, C(KC_D) }, /* d_spc [18, 32] */
+    { { KC_F, KC_F23, COMBO_END, COMBO_END }, C(KC_F) }, /* f_spc [19, 32] */
+    { { KC_G, KC_F23, COMBO_END, COMBO_END }, C(KC_G) }, /* g_spc [20, 32] */
+    { { KC_Z, KC_F23, COMBO_END, COMBO_END }, C(KC_Z) }, /* z_spc [24, 32] */
+    { { KC_X, KC_F23, COMBO_END, COMBO_END }, C(KC_X) }, /* x_spc [25, 32] */
+    { { KC_C, KC_F23, COMBO_END, COMBO_END }, C(KC_C) }, /* c_spc [26, 32] */
+    { { KC_F23, KC_V, COMBO_END, COMBO_END }, C(KC_V) }, /* v_spc [32, 27] */
+    { { KC_B, KC_F23, COMBO_END, COMBO_END }, C(KC_B) }, /* b_spc [28, 32] */
     { { LT(3, KC_UP), KC_Q, COMBO_END, COMBO_END }, C(KC_Y) }, /* q_up [33, 9] */
     { { KC_W, LT(3, KC_UP), COMBO_END, COMBO_END }, C(KC_U) }, /* w_up [10, 33] */
     { { KC_E, LT(3, KC_UP), COMBO_END, COMBO_END }, C(KC_I) }, /* e_up [11, 33] */
@@ -345,29 +377,29 @@ static const vial_combo_entry_t PROGMEM peco_combos[PECO_COMBO_COUNT] = {
     { { LT(3, KC_UP), KC_C, COMBO_END, COMBO_END }, C(KC_C) }, /* c_up [33, 26] */
     { { KC_V, LT(3, KC_UP), COMBO_END, COMBO_END }, C(KC_V) }, /* v_up [27, 33] */
     { { KC_B, LT(3, KC_UP), COMBO_END, COMBO_END }, C(KC_B) }, /* b_up [28, 33] */
-    { { KC_Q, KC_F23, COMBO_END, COMBO_END }, C(KC_1) }, /* q_sp3 [9, 34] */
-    { { KC_W, KC_F23, COMBO_END, COMBO_END }, C(KC_2) }, /* w_sp3 [10, 34] */
-    { { KC_F23, KC_E, COMBO_END, COMBO_END }, C(KC_3) }, /* e_sp3 [34, 11] */
-    { { KC_R, KC_F23, COMBO_END, COMBO_END }, C(KC_4) }, /* r_sp3 [12, 34] */
-    { { KC_T, KC_F23, COMBO_END, COMBO_END }, C(KC_5) }, /* t_sp3 [13, 34] */
-    { { KC_F23, KC_A, COMBO_END, COMBO_END }, S(KC_1) }, /* a_sp3 [34, 16] */
-    { { KC_S, KC_F23, COMBO_END, COMBO_END }, S(KC_2) }, /* s_sp3 [17, 34] */
-    { { KC_D, KC_F23, COMBO_END, COMBO_END }, S(KC_3) }, /* d_sp3 [18, 34] */
-    { { KC_F23, KC_F, COMBO_END, COMBO_END }, S(KC_4) }, /* f_sp3 [34, 19] */
-    { { KC_G, KC_F23, COMBO_END, COMBO_END }, S(KC_5) }, /* g_sp3 [20, 34] */
-    { { KC_B, KC_F23, COMBO_END, COMBO_END }, G(KC_V) }, /* b_sp3 [28, 34] */
-    { { KC_LSFT, KC_SPC, COMBO_END, COMBO_END }, KC_R }, /* rotate [22, 32] */
+    { { KC_Q, KC_F22, COMBO_END, COMBO_END }, C(KC_1) }, /* q_sp3 [9, 34] */
+    { { KC_W, KC_F22, COMBO_END, COMBO_END }, C(KC_2) }, /* w_sp3 [10, 34] */
+    { { KC_F22, KC_E, COMBO_END, COMBO_END }, C(KC_3) }, /* e_sp3 [34, 11] */
+    { { KC_R, KC_F22, COMBO_END, COMBO_END }, C(KC_4) }, /* r_sp3 [12, 34] */
+    { { KC_T, KC_F22, COMBO_END, COMBO_END }, C(KC_5) }, /* t_sp3 [13, 34] */
+    { { KC_F22, KC_A, COMBO_END, COMBO_END }, S(KC_1) }, /* a_sp3 [34, 16] */
+    { { KC_S, KC_F22, COMBO_END, COMBO_END }, S(KC_2) }, /* s_sp3 [17, 34] */
+    { { KC_D, KC_F22, COMBO_END, COMBO_END }, S(KC_3) }, /* d_sp3 [18, 34] */
+    { { KC_F22, KC_F, COMBO_END, COMBO_END }, S(KC_4) }, /* f_sp3 [34, 19] */
+    { { KC_G, KC_F22, COMBO_END, COMBO_END }, S(KC_5) }, /* g_sp3 [20, 34] */
+    { { KC_B, KC_F22, COMBO_END, COMBO_END }, G(KC_V) }, /* b_sp3 [28, 34] */
+    { { KC_LSFT, KC_F23, COMBO_END, COMBO_END }, KC_R }, /* rotate [22, 32] */
     { { LT(4, KC_ENT), KC_LALT, COMBO_END, COMBO_END }, BRUSH }, /* blush [29, 30] */
-    { { KC_SPC, LT(3, KC_UP), COMBO_END, COMBO_END }, OSL(6) }, /* SL_sub1 [32, 33] */
-    { { KC_F23, KC_SPC, COMBO_END, COMBO_END }, OSL(7) }, /* SL_sub2 [34, 32] */
-    { { LT(3, KC_UP), KC_F23, COMBO_END, COMBO_END }, OSL(8) }, /* SL_sub3 [33, 34] */
+    { { KC_F23, LT(3, KC_UP), COMBO_END, COMBO_END }, OSL(6) }, /* SL_sub1 [32, 33] */
+    { { KC_F22, KC_F23, COMBO_END, COMBO_END }, OSL(7) }, /* SL_sub2 [34, 32] */
+    { { LT(3, KC_UP), KC_F22, COMBO_END, COMBO_END }, OSL(8) }, /* SL_sub3 [33, 34] */
     { { LT(3, KC_UP), MT(MOD_RCTL, KC_BSPC), COMBO_END, COMBO_END }, OSL(11) }, /* SL_func [33, 15] */
-    { { KC_F23, KC_B, KC_G, COMBO_END }, MO(10) }, /* MO_blue [34, 28, 20] */
+    { { KC_F22, KC_B, KC_G, COMBO_END }, MO(10) }, /* MO_blue [34, 28, 20] */
     { { LT(9, KC_TAB), LT(3, KC_UP), COMBO_END, COMBO_END }, OSL(12) }, /* SL_macro [8, 33] */
     { { KC_2, KC_3, KC_4, KC_1 }, QK_BOOT }, /* n1234 [3, 4, 5, 2] */
     { { LT(4, KC_ENT), KC_LCTL, COMBO_END, COMBO_END }, KC_F7 }, /* f7 [29, 31] */
-    { { LT(4, KC_ENT), KC_SPC, COMBO_END, COMBO_END }, KC_F8 }, /* f8 [29, 32] */
-    { { KC_F21, KC_F20, COMBO_END, COMBO_END }, MS_BTN3 }, /* NB2press [39, 40] */
+    { { LT(4, KC_ENT), KC_F23, COMBO_END, COMBO_END }, KC_F8 }, /* f8 [29, 32] */
+    { { KC_7, KC_8, COMBO_END, COMBO_END }, MS_BTN3 }, /* NB2press [39, 40] */
     { { KC_LSFT, MT(MOD_LSFT, KC_Y), COMBO_END, COMBO_END }, KC_Y }, /* S_S [22, 23] */
 };
 /* ZMK `layers = <...>` per default combo slot, as a layer bitmask (0 = any layer). */

@@ -3,7 +3,8 @@
 
 Physical positions: the PECO70_SPLIT ZMK physical layout (peco70.dtsi, units of
 1/100 key), both halves on one board. ZMK position 63 (no key) is left out, so
-the 70 keys keep the ZMK order (that is also the order of LAYOUT()).
+the 77 keys keep the ZMK order (that is also the order of LAYOUT()); ZMK 78
+(right row-5 Col6) has no column on this board.
 """
 import json
 import os
@@ -17,27 +18,34 @@ PHYS = [(100, 0, 0), (100, 125, 0), (100, 225, 0), (100, 325, 0), (100, 425, 0),
         (100, 0, 200), (175, 125, 200), (100, 300, 200), (100, 400, 200), (100, 500, 200), (100, 600, 200), (100, 700, 200),
         (100, 0, 300), (125, 125, 300), (100, 250, 300), (100, 350, 300), (100, 450, 300), (100, 550, 300), (100, 650, 300), (100, 750, 300),
         (125, 125, 400), (125, 250, 400), (125, 375, 400), (125, 500, 400), (100, 625, 400), (125, 725, 400),
-        (100, 525, 500), (100, 625, 500), (100, 725, 500),
+        (100, 525, 525), (100, 625, 525), (100, 725, 525),
         (100, 900, 0), (100, 1000, 0), (100, 1100, 0), (100, 1200, 0), (100, 1300, 0), (100, 1400, 0),
         (100, 950, 100), (100, 1050, 100), (100, 1150, 100), (100, 1250, 100), (100, 1350, 100), (100, 1450, 100),
         (100, 975, 200), (100, 1075, 200), (100, 1175, 200), (100, 1275, 200), (100, 1375, 200), (100, 1475, 200),
         (100, 1025, 300), (100, 1125, 300), (100, 1225, 300), (100, 1325, 300), (100, 1425, 300), (100, 1525, 300),
         (150, 1025, 400), (0, 1175, 400), (125, 1175, 400), (125, 1300, 400), (100, 1425, 400), (100, 1525, 400),
-        (100, 1025, 600), (100, 1125, 600), (100, 1225, 600)]
+        (100, 1025, 525), (100, 1125, 525), (100, 1225, 525),
+        # row 5 keys added on PECO70_SPLIT (ZMK 71-78), 1u
+        (100, 125, 525), (100, 225, 525), (100, 325, 525), (100, 425, 525),
+        (100, 1325, 525), (100, 1425, 525), (100, 1525, 525), (100, 1625, 525)]
 
 # matrix position of each ZMK position on PECO_UNION (6 rows x 13 cols)
 #   left  = PECO70_SPLIT left matrix (cols 0-6)
 #   right = PECO70_SPLIT right matrix shifted to cols 7-12, except
 #           row 4: Col7 has no key, the first thumb key (ZMK 62) is on Col8
-#           row 5: the three thumb keys (ZMK 68-70) are on Col10-Col12
+#           row 5: the three thumb keys (ZMK 68-70) are on Col10-Col12,
+#                  the keys added later (ZMK 75-77) on Col7-Col9
+#   row 5 uses all 13 columns
 MATRIX = ([(0, c) for c in range(7)] + [(1, c) for c in range(7)] + [(2, c) for c in range(7)] +
           [(3, c) for c in range(7)] + [(4, 0)] + [(4, c) for c in range(1, 7)] + [(5, 4), (5, 5), (5, 6)] +
           [(0, c) for c in range(7, 13)] + [(1, c) for c in range(7, 13)] + [(2, c) for c in range(7, 13)] +
           [(3, c) for c in range(7, 13)] + [(4, 8), None, (4, 9), (4, 10), (4, 11), (4, 12)] +
-          [(5, 10), (5, 11), (5, 12)])
-assert len(PHYS) == len(MATRIX) == 71
+          [(5, 10), (5, 11), (5, 12)] +
+          [(5, 0), (5, 1), (5, 2), (5, 3)] +          # ZMK 71-74: left row 5 Col0-Col3
+          [(5, 7), (5, 8), (5, 9), None])             # ZMK 75-77 -> Col7-Col9, 78 has no column here
+assert len(PHYS) == len(MATRIX) == 79
 KEYS = [(m, p) for m, p in zip(MATRIX, PHYS) if m is not None]
-assert len(KEYS) == 70 and len({m for m, _ in KEYS}) == 70
+assert len(KEYS) == 77 and len({m for m, _ in KEYS}) == 77
 assert (4, 7) not in {m for m, _ in KEYS}
 
 # XIAO RP2040 Plus pad -> GPIO (Seeed wiki pin map)
