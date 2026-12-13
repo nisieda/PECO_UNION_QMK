@@ -68,3 +68,7 @@ python3 tools/gen_layout.py      # keyboard.json と vial.json
 - ZMK の `layers = <...>` 付きのコンボは、同じレイヤーでだけ効くようにしています。
 - ZMK の `macro_01`〜`macro_09`（パスワードのような文字列）は公開リポジトリに載せないため、中身を空にしています。Vial のマクロ M4〜M12 に入力してください（キーボード本体にだけ保存されます）。
 - ZMK キーマップの BT / 出力切り替えなど、有線の QMK では意味のないキーは `KC_NO` にしています。
+
+## ブートローダーに入る（ブートマジックキー）
+
+ROW0/COL1（左側）または ROW0/COL7（右側）のキーを押したまま USB を接続すると UF2 ブートローダーに入ります（QMK Bootmagic、`keyboards/peco_union/peco_union.c`）。このとき EEPROM も消去され、Vial で変更したキーマップは初期状態に戻ります。
